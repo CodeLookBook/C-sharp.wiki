@@ -1,1 +1,1 @@
-Hello to ewerybody!
+Hello to everybody!
